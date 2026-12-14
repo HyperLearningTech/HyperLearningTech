@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="92" viewBox="0 0 416 92" role="img" aria-label="Hyper Learning Tech — AI-Powered Learning Platform">
+  <rect x="1" y="1" width="414" height="90" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- HL Logo Mark -->
+  <g transform="translate(2, 3)">
+    <rect x="24" y="19" width="6" height="30" rx="2.5" fill="#0111BF"/>
+    <path d="M 29 31 H 43 V 21.5 A 2.5 2.5 0 0 1 45.5 19 H 46.5 A 2.5 2.5 0 0 1 49 21.5 V 31.5 L 43 39 V 36 H 29 Z" fill="#0111BF"/>
+    <path d="M 55.5 29.5 L 55.5 38 L 49 44 L 33 58.5 Z" fill="#000000"/>
+    <path d="M 49 38 H 56 V 50 H 68.5 A 2.5 2.5 0 0 1 71 52.5 V 53.5 A 2.5 2.5 0 0 1 68.5 56 H 49 Z" fill="#000000"/>
+  </g>
+
+  <!-- Subtle Vertical Divider -->
+  <line x1="90" y1="22" x2="90" y2="70" stroke="#E2E8F0" stroke-width="1.25" stroke-linecap="round"/>
+
+  <!-- Brand Typography -->
+  <text x="108" y="43" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24.5" font-weight="700" letter-spacing="-0.5" fill="#0F172A">Hyper Learning Tech</text>
+  <text x="108" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="0.25" fill="#64748B">AI-Powered Learning Platform</text>
+</svg>
